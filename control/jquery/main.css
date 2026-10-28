@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+
+body{
+  margin: 0;
+}
+
+.buttons{
+  background: rgb(178, 221, 178);
+  position: fixed;
+  top: 10px;
+  left: 10px;
+}
+
+.container{
+  background: rgb(178, 221, 178);
+  height: 100vh;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.container.swap{
+  background: cornflowerblue ;
+}
+
+.box{
+  background: cornflowerblue;
+  width: 100px;
+  height: 100px;
+
+  animation: spin 5s infinite linear;
+  animation-play-state: paused;
+}
+
+.box.swap {
+  background: rgb(178, 221, 178);
+}
+
+.box.spin{
+  /* background: rebeccapurple; */
+  animation-play-state:running;
+}
+
+@keyframes spin {
+  0% {
+    rotate: 0;
+  }
+
+  100% {
+    rotate: 360deg;
+  }
+}
+
+.hi{
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  width: 200px;
+
+  opacity: 0;
+}
+
+.draggable{
+  cursor: grab;
+}
+
+/* .hi.reveal{
+  opacity: 1;
+} */

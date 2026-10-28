@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>javascript exercise</title>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+   <button onclick="change()">Click me...</button>
+   <button onclick="evil()">evil</button>
+
+   <div class="menu">
+  Hello World!
+    </div>
+
+    <div class="gear"></div>
+
+
+    <script>
+     var menu = document.querySelector(".menu");
+     var gear = document.querySelector(".gear");
+
+    //  putting the var and equaling it to the variable can just use it and save time
+
+
+    function change() {
+        console.log('it works!');
+        menu.classList.toggle("active");
+        gear.classList.toggle("spin");
+        document.body.classList.toggle("dark");
+    }
+
+     function evil() {
+        console.log("eviling");
+        gear.classList.toggle("evil")
+        menu.classList.toggle("evil")
+     }
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+
+body{
+  background: cornflowerblue;
+
+  transition: background 1s ease-in-out;
+}
+
+.dark{
+  background: rgb(59, 94, 160);
+}
+
+.menu{
+  background: lightgreen;
+  font-family:monospace;
+  font-size: 150%;
+  padding: 20px;
+  position: fixed;
+  height: 100%;
+  width: 300px;
+  text-align: center;
+
+  top: 0;
+  right: -300px;
+
+  transition: right 1s ease-in-out, background 1s;
+}
+
+.active {
+  right: 0;
+}
+
+.gear{
+  background: lightgreen;
+  width: 100px;
+  height: 100px;
+
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+
+  transition: rotate 0.5s ease-in-out, background 1s;
+}
+
+.spin{
+  rotate: 180deg;
+}
+
+.evil{
+  background: crimson;
+}

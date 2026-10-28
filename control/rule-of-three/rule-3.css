@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+
+body{
+  margin: 0;
+}
+
+.hallway{
+  background-image: url(assests/BG.jpg);
+  background-size: cover;
+  background-position: center;
+
+  width: 100vw;
+  height: 100vh;
+  
+  overflow: hidden;
+
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+  position: relative;
+}
+
+.halway.btn{
+  background-image: url(assests/BG\ -\ Gredient.png);
+}
+
+.halway-btn{
+  position: absolute;
+  padding: 5px;
+}
+
+.cord{
+  width: 10px;
+  
+  position: absolute;
+  right: 39%;
+  top: 25%;
+}
+
+.interact{
+  width: 16px;
+  mix-blend-mode:exclusion;
+  
+  position: absolute;
+  right: 38.8%;
+  top: 55.5%;
+}
+
+
+button,.interact{
+  background: none;    
+  border: none;        
+  padding: 0;          
+  cursor: pointer;
+}
+
+.Q{
+  width: 10px;
+  cursor: pointer;
+
+  position:absolute;
+  bottom: 50%;
+  right: 50%;
+
+  /* background: red; */
+}
+
+
+.docu{
+  width: 400px;
+  position: absolute;
+  right: 37%;
+  bottom:  -120%;
+
+  cursor: pointer;
+
+  transition: bottom 1s ease-in-out;
+}
+
+.docu.show{
+  bottom: 20%;
+}
+
+
+.NOTICE{
+  width: 70px;
+  
+  position: absolute;
+  left: 37%;
+  bottom: 20%;
+}
+
+.darling{
+  align-items: center;
+  /* position:fixed; */
+  position:absolute;
+
+  top: 32.5%;
+  right: 37%;
+
+  display: none;
+
+}
+
+.darling.showD{
+  display: block;
+}
+
+.trench{
+  align-items: center;
+  position:fixed;
+
+  mix-blend-mode:darken;
+
+  display: none;
+
+  transition: all 0.5s ease-in-out;
+}
+
+.trench.showT{
+  display: block;
+}
