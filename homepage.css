@@ -1,7 +1,11 @@
+
+
 body {
     background-image: url(assets-homepage/sea-bg\ Large.jpeg);
     background-size: cover;
     margin: 40px;
+
+    font-family: monospace;
 }
 
 h1 {

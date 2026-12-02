@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+
+body {
+    background-image: url(ocean-assests/water_water_0055_02.jpg);
+    background-size: 1500px; 
+    margin: 40px;
+
+    font-family: monospace;
+}
+
+h1{
+  font-family: monospace;
+  font-weight: bolder;
+
+  color: chartreuse;
+}
+
+p{
+  font-family: monospace;
+  font-style: italic;
+
+  color: white;
+  font-size: 16px;
+}
+
+
+ul {
+  /* Remove the default bullet points entirely */
+  list-style-type: none; 
+  padding: 0;
+  margin: 0;
+}
+
+ul li {
+  background-image: url(ocean-assests/red.png);
+  background-repeat: no-repeat;
+  
+  background-position: 0px center; 
+  
+  background-size: 50px 50px; 
+  
+  padding-left: 60px; 
+  padding-top: 10px;
+  padding-bottom: 10px;
+
+  color: rgb(206, 255, 206);
+  font-size: 17px;
+  font-style: italic;
+  /* font-weight:bold; */
+
+}
+
+li, .fish-1{
+  background-image: url(ocean-assests/red.png);
+}
+
+li, .fish-2{
+  background-image: url(ocean-assests/fish\ stripe.png);
+}
+
+li, .fish-3{
+  background-image: url(ocean-assests/clown.png);
+}
+
+
+summary{
+  padding: 5px;
+  cursor: pointer;
+}
+
+.poster{
+  width: 20%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  gap: 10px;
+}
+
+.quote{
+  color: rgb(3, 33, 16);
+}
+
+.key{
+  border: 3px dotted chartreuse;
+  display: inline-block;
+  padding: 10px;
+}

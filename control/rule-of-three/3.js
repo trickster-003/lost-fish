@@ -1,7 +1,15 @@
+// $(".halway-btn").click(
+//     function(){
+//         console.log("you clicked!")
+//         $(".halway-gredient").toggleClass("showG");
+//     }
+// );
+
+
 $(".halway-btn").click(
     function(){
         console.log("you clicked!")
-        $(".halway-btn").addClass("btn");
+        $(".halway").toggleClass("showH");
     }
 );
 
